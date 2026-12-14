@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+/* Tipical device breakpoints 
+pequenas telas: até 600px
+celular: De 600px até 768px
+tablet: De 768px até 1024px
+desktop: De 992px a 1280px
+telas grandes: 1200px a 1536px
+*/
+
+@media screen and (min-width: 768px) {
+  i#burger {
+    display: none;
+  }
+
+  menu {
+    display: block;
+  }
+
+  menu > ul > li {
+    display: inline-block;
+  }
+
+  main {
+    width: 768px;
+  }
+}
